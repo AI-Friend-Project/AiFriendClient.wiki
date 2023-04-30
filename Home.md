@@ -1,2 +1,2 @@
-# # AI Friend
+# AI Friend
 
