@@ -12,7 +12,7 @@
 3. with Friends
 
 ## Recommend
-1. KeyBERT
+1. [KeyBERT](https://github.com/AI-Friend-Project/AiFriendClient/wiki/Recommend#keybert)
 2. Word2Vec
 3. Adding Category
 
