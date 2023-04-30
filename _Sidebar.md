@@ -7,7 +7,7 @@
 
 # Guide & API Documentation
 ## Chatting
-1. GPT-2
+1. [GPT-2](https://github.com/AI-Friend-Project/AiFriendClient/wiki/Chatting#gpt-2)
 2. with AI
 3. with Friends
 
