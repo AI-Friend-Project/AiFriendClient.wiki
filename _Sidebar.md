@@ -6,4 +6,8 @@
 5. Marketing
 
 # Guide & API Documentation
+1. Chatting
+> A. GPT-2
+> B. with AI
+> C. with Friends
 
