@@ -20,4 +20,8 @@
 > * Extract category
 3. Adding Category
 
-
+## Other Features
+1. Join-in & Log-in
+2. Writing Board
+3. Making Friend
+4. Notification
