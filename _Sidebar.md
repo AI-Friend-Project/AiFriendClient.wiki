@@ -14,10 +14,6 @@
 ## Recommend
 1. KeyBERT
 2. Word2Vec
-> * Guide
-> * Dataset
-> * Learning
-> * Extract category
 3. Adding Category
 
 ## Other Features
