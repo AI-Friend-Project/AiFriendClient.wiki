@@ -13,7 +13,7 @@
 
 ## Recommend
 1. [KeyBERT](https://github.com/AI-Friend-Project/AiFriendClient/wiki/Recommend#keybert)
-2. Word2Vec
+2. [Word2Vec](https://github.com/AI-Friend-Project/AiFriendClient/wiki/Recommend#word2vec)
 3. Adding Category
 
 ## Other Features
