@@ -6,8 +6,18 @@
 5. Marketing
 
 # Guide & API Documentation
-1. Chatting
-> * GPT-2
-> * with AI
-> * with Friends
+## Chatting
+1. GPT-2
+2. with AI
+3. with Friends
+
+## Recommend
+1. KeyBERT
+2. Word2Vec
+> * Guide
+> * Dataset
+> * Learning
+> * Extract category
+3. Adding Category
+
 
