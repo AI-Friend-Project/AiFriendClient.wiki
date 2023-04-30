@@ -21,3 +21,13 @@
 2. Writing Board
 3. Making Friend
 4. Notification
+
+## Server
+
+## Firebase
+1. Guide
+2. AI chat
+3. Board
+4. ChatRoomList
+5. fav
+6. user
